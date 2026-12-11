@@ -168,7 +168,7 @@
   .videos figure { margin: 0; }
   .videos video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px; background: var(--green-deep); }
   .videos figcaption { font-size: .92rem; color: var(--muted); margin-top: .35rem; }
-  @media (min-width: 700px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 700px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 520px) {
     .videos { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
     .videos figure { scroll-snap-align: start; }
@@ -281,15 +281,15 @@
         <figcaption data-i18n="capFront"></figcaption>
       </figure>
       <figure>
-        <a href="photos/g01.jpg"><img src="photos/g01.jpg" width="900" height="1200" alt="" data-i18n-alt="capAnnie" loading="lazy"></a>
-        <figcaption data-i18n="capAnnie"></figcaption>
-      </figure>
-      <figure>
         <a href="photos/g02.jpg"><img src="photos/g02.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
         <figcaption data-i18n="capArm"></figcaption>
       </figure>
       <figure>
         <a href="photos/g03.jpg"><img src="photos/g03.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g12.jpg"><img src="photos/g12.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
         <figcaption data-i18n="capArm"></figcaption>
       </figure>
       <figure>
@@ -301,14 +301,6 @@
         <figcaption data-i18n="capLeg"></figcaption>
       </figure>
       <figure>
-        <a href="photos/g06.jpg"><img src="photos/g06.jpg" width="900" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
-        <figcaption data-i18n="capLeg"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g07.jpg"><img src="photos/g07.jpg" width="900" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
-        <figcaption data-i18n="capLeg"></figcaption>
-      </figure>
-      <figure>
         <a href="photos/g08.jpg"><img src="photos/g08.jpg" width="675" height="1200" alt="" data-i18n-alt="capNeck" loading="lazy"></a>
         <figcaption data-i18n="capNeck"></figcaption>
       </figure>
@@ -317,28 +309,8 @@
         <figcaption data-i18n="capCupping"></figcaption>
       </figure>
       <figure>
-        <a href="photos/g10.jpg"><img src="photos/g10.jpg" width="900" height="1200" alt="" data-i18n-alt="capCupping" loading="lazy"></a>
-        <figcaption data-i18n="capCupping"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g11.jpg"><img src="photos/g11.jpg" width="900" height="1200" alt="" data-i18n-alt="capCupping" loading="lazy"></a>
-        <figcaption data-i18n="capCupping"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g12.jpg"><img src="photos/g12.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
-        <figcaption data-i18n="capArm"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g13.jpg"><img src="photos/g13.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
-        <figcaption data-i18n="capArm"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g14.jpg"><img src="photos/g14.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
-        <figcaption data-i18n="capArm"></figcaption>
-      </figure>
-      <figure>
-        <a href="photos/g15.jpg"><img src="photos/g15.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
-        <figcaption data-i18n="capArm"></figcaption>
+        <a href="photos/g11.jpg"><img src="photos/g11.jpg" width="900" height="1200" alt="" data-i18n-alt="capCuppingAfter" loading="lazy"></a>
+        <figcaption data-i18n="capCuppingAfter"></figcaption>
       </figure>
     </div>
   </section>
@@ -377,6 +349,7 @@
 <script>
 const T = {
   th: {
+    capCuppingAfter: "หลังครอบแก้ว",
     capLeg: "นวดขา",
     capNeck: "นวดคอและศีรษะ",
     capStretch: "ยืดเส้นไหล่และหลัง",
@@ -410,6 +383,7 @@ const T = {
     capFront: "หน้าร้าน"
   },
   en: {
+    capCuppingAfter: "After cupping",
     capLeg: "Leg massage",
     capNeck: "Neck and head massage",
     capStretch: "Shoulder and back stretch",
@@ -443,6 +417,7 @@ const T = {
     capFront: "The shop front"
   },
   ru: {
+    capCuppingAfter: "После баночного массажа",
     capLeg: "Массаж ног",
     capNeck: "Массаж шеи и головы",
     capStretch: "Растяжка плеч и спины",
@@ -476,6 +451,7 @@ const T = {
     capFront: "Вход в салон"
   },
   zh: {
+    capCuppingAfter: "拔罐后",
     capLeg: "腿部按摩",
     capNeck: "颈部和头部按摩",
     capStretch: "肩背拉伸",
@@ -509,6 +485,7 @@ const T = {
     capFront: "店面"
   },
   ko: {
+    capCuppingAfter: "부항 후",
     capLeg: "다리 마사지",
     capNeck: "목과 머리 마사지",
     capStretch: "어깨와 등 스트레칭",
@@ -542,6 +519,7 @@ const T = {
     capFront: "가게 입구"
   },
   ja: {
+    capCuppingAfter: "カッピング後",
     capLeg: "脚のマッサージ",
     capNeck: "首と頭のマッサージ",
     capStretch: "肩と背中のストレッチ",
