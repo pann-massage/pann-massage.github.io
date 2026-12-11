@@ -161,15 +161,26 @@
 
   .gallery { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); margin: 0; }
   .gallery figure { margin: 0; }
-  .gallery img { width: 100%; height: auto; display: block; border-radius: 10px; background: var(--paper); }
-  .gallery figure:only-child { grid-column: 1 / -1; }
+  .section--wide { max-width: 68rem; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery a { display: block; border-radius: 10px; }
+  .videos { display: grid; gap: .75rem; grid-template-columns: repeat(3, 1fr); }
+  .videos figure { margin: 0; }
+  .videos video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px; background: var(--green-deep); }
+  .videos figcaption { font-size: .92rem; color: var(--muted); margin-top: .35rem; }
+  @media (min-width: 700px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+  @media (max-width: 520px) {
+    .videos { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+    .videos figure { scroll-snap-align: start; }
+  }
+  .gallery img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; background: var(--paper); }
   .gallery figcaption { font-size: .92rem; color: var(--muted); margin-top: .35rem; }
 
   .band { margin: clamp(2.25rem, 6vw, 3.5rem) 0 0; }
   .band:first-of-type { margin-top: 0; }
   .band img { display: block; width: 100%; height: clamp(13rem, 40vw, 26rem); object-fit: cover; }
   .band--sunset img { object-position: center 40%; }
-  .about__img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; margin: .5rem 0 0; }
+  .about__img { display: block; width: 100%; max-width: 26rem; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 30%; border-radius: 10px; margin: .5rem 0 0; }
   .credits { font-size: .8rem; margin-top: .75rem; }
   footer { text-align: left; max-width: 44rem; margin: 3rem auto 0; padding: 1.5rem clamp(1.25rem, 5vw, 2rem) 2rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
 
@@ -227,7 +238,7 @@
   <section class="section" id="about" aria-labelledby="about-h">
     <h2 id="about-h" data-i18n="aboutTitle"></h2>
     <p class="section__lead" data-i18n="aboutExp"></p>
-    <img class="about__img" src="photos/hands.jpg" width="1200" height="900" alt="" data-i18n-alt="altHands" loading="lazy">
+    <img class="about__img" src="photos/annie.jpg" width="900" height="1200" alt="" data-i18n-alt="capAnnie" loading="lazy">
     <ul class="facts">
       <li><span class="k" data-i18n="kLang"></span><span data-i18n="vLang"></span></li>
       <li><span class="k" data-i18n="kHours"></span><span><span data-i18n="hours"></span><br><span data-i18n="last"></span></span></li>
@@ -262,19 +273,97 @@
     <a class="btn-map" href="https://www.google.com/maps/search/?api=1&query=7.9960867%2C98.3911487&query_place_id=ChIJ2Xr0VQA3UDARCU57JImlFdk" target="_blank" rel="noopener" data-i18n="openMaps"></a>
   </section>
 
-  <section class="section" id="photos" aria-labelledby="photos-h">
+  <section class="section section--wide" id="photos" aria-labelledby="photos-h">
     <h2 id="photos-h" data-i18n="photosTitle"></h2>
     <div class="gallery">
       <figure>
-        <img src="photos/shop-front.jpg" width="900" height="968" alt="" data-i18n-alt="capFront">
+        <a href="photos/shop-front.jpg"><img src="photos/shop-front.jpg" width="900" height="968" alt="" data-i18n-alt="capFront" loading="lazy"></a>
         <figcaption data-i18n="capFront"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g01.jpg"><img src="photos/g01.jpg" width="900" height="1200" alt="" data-i18n-alt="capAnnie" loading="lazy"></a>
+        <figcaption data-i18n="capAnnie"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g02.jpg"><img src="photos/g02.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g03.jpg"><img src="photos/g03.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g04.jpg"><img src="photos/g04.jpg" width="1200" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
+        <figcaption data-i18n="capLeg"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g05.jpg"><img src="photos/g05.jpg" width="900" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
+        <figcaption data-i18n="capLeg"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g06.jpg"><img src="photos/g06.jpg" width="900" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
+        <figcaption data-i18n="capLeg"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g07.jpg"><img src="photos/g07.jpg" width="900" height="1200" alt="" data-i18n-alt="capLeg" loading="lazy"></a>
+        <figcaption data-i18n="capLeg"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g08.jpg"><img src="photos/g08.jpg" width="675" height="1200" alt="" data-i18n-alt="capNeck" loading="lazy"></a>
+        <figcaption data-i18n="capNeck"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g09.jpg"><img src="photos/g09.jpg" width="900" height="1200" alt="" data-i18n-alt="capCupping" loading="lazy"></a>
+        <figcaption data-i18n="capCupping"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g10.jpg"><img src="photos/g10.jpg" width="900" height="1200" alt="" data-i18n-alt="capCupping" loading="lazy"></a>
+        <figcaption data-i18n="capCupping"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g11.jpg"><img src="photos/g11.jpg" width="900" height="1200" alt="" data-i18n-alt="capCupping" loading="lazy"></a>
+        <figcaption data-i18n="capCupping"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g12.jpg"><img src="photos/g12.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g13.jpg"><img src="photos/g13.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g14.jpg"><img src="photos/g14.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+      <figure>
+        <a href="photos/g15.jpg"><img src="photos/g15.jpg" width="900" height="1200" alt="" data-i18n-alt="capArm" loading="lazy"></a>
+        <figcaption data-i18n="capArm"></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--wide" id="videos" aria-labelledby="videos-h">
+    <h2 id="videos-h" data-i18n="videosTitle"></h2>
+    <div class="videos">
+      <figure>
+        <video src="videos/video-1.mp4" poster="videos/poster-1.jpg" controls muted playsinline preload="none" width="540" height="960"></video>
+        <figcaption data-i18n="capStretch"></figcaption>
+      </figure>
+      <figure>
+        <video src="videos/video-2.mp4" poster="videos/poster-2.jpg" controls muted playsinline preload="none" width="540" height="960"></video>
+        <figcaption data-i18n="capNeck"></figcaption>
+      </figure>
+      <figure>
+        <video src="videos/video-3.mp4" poster="videos/poster-3.jpg" controls muted playsinline preload="none" width="540" height="960"></video>
+        <figcaption data-i18n="capLeg"></figcaption>
       </figure>
     </div>
   </section>
 
   <footer>
     <p>พี่แอน นวดคลายเส้น<br>47/43 ม.1 ซอยประเสริฐ ต.ป่าคลอก อ.ถลาง จ.ภูเก็ต 83110<br>093 267 8945</p>
-    <p class="credits">Beach, sunset and massage photos from <a href="https://unsplash.com/license">Unsplash</a> by Ben Koorengevel, Timur Kozmenko and Toa Heftiba.</p>
+    <p class="credits">Beach and sunset photos from <a href="https://unsplash.com/license">Unsplash</a> by Ben Koorengevel and Timur Kozmenko.</p>
   </footer>
 </main>
 
@@ -288,9 +377,15 @@
 <script>
 const T = {
   th: {
+    capLeg: "นวดขา",
+    capNeck: "นวดคอและศีรษะ",
+    capStretch: "ยืดเส้นไหล่และหลัง",
+    videosTitle: "วิดีโอ",
+    capAnnie: "พี่แอนกำลังนวด",
+    capCupping: "ครอบแก้ว",
+    capArm: "นวดแขน",
     altBeach: "ชายหาดและต้นมะพร้าวที่ภูเก็ต",
     altSunset: "พระอาทิตย์ตกที่ทะเลภูเก็ต",
-    altHands: "ภาพประกอบการนวด",
     langLabel: "ภาษา",
     tagline: "ร้านนวดส่วนตัวของพี่แอน ประสบการณ์นวด 30 ปี",
     call: "โทรจองคิว",
@@ -315,9 +410,15 @@ const T = {
     capFront: "หน้าร้าน"
   },
   en: {
+    capLeg: "Leg massage",
+    capNeck: "Neck and head massage",
+    capStretch: "Shoulder and back stretch",
+    videosTitle: "Videos",
+    capAnnie: "Annie at work",
+    capCupping: "Cupping",
+    capArm: "Arm massage",
     altBeach: "Beach and palm trees in Phuket",
     altSunset: "Sunset over the sea in Phuket",
-    altHands: "Massage (illustrative photo)",
     langLabel: "Language",
     tagline: "Annie's private massage shop, with 30 years of experience",
     call: "Call to book",
@@ -342,9 +443,15 @@ const T = {
     capFront: "The shop front"
   },
   ru: {
+    capLeg: "Массаж ног",
+    capNeck: "Массаж шеи и головы",
+    capStretch: "Растяжка плеч и спины",
+    videosTitle: "Видео",
+    capAnnie: "Энни за работой",
+    capCupping: "Баночный массаж",
+    capArm: "Массаж рук",
     altBeach: "Пляж и пальмы на Пхукете",
     altSunset: "Закат над морем на Пхукете",
-    altHands: "Массаж (иллюстрация)",
     langLabel: "Язык",
     tagline: "Частный массажный салон Энни, 30 лет опыта",
     call: "Позвонить и записаться",
@@ -369,9 +476,15 @@ const T = {
     capFront: "Вход в салон"
   },
   zh: {
+    capLeg: "腿部按摩",
+    capNeck: "颈部和头部按摩",
+    capStretch: "肩背拉伸",
+    videosTitle: "视频",
+    capAnnie: "安妮正在按摩",
+    capCupping: "拔罐",
+    capArm: "手臂按摩",
     altBeach: "普吉岛的海滩和椰子树",
     altSunset: "普吉岛海上的日落",
-    altHands: "按摩（示意图）",
     langLabel: "语言",
     tagline: "安妮的私人按摩店，30年按摩经验",
     call: "致电预约",
@@ -396,9 +509,15 @@ const T = {
     capFront: "店面"
   },
   ko: {
+    capLeg: "다리 마사지",
+    capNeck: "목과 머리 마사지",
+    capStretch: "어깨와 등 스트레칭",
+    videosTitle: "영상",
+    capAnnie: "마사지 중인 애니",
+    capCupping: "부항",
+    capArm: "팔 마사지",
     altBeach: "푸켓의 해변과 야자수",
     altSunset: "푸켓 바다의 노을",
-    altHands: "마사지 (참고 이미지)",
     langLabel: "언어",
     tagline: "30년 경력 애니의 프라이빗 마사지숍",
     call: "전화로 예약하기",
@@ -423,9 +542,15 @@ const T = {
     capFront: "가게 입구"
   },
   ja: {
+    capLeg: "脚のマッサージ",
+    capNeck: "首と頭のマッサージ",
+    capStretch: "肩と背中のストレッチ",
+    videosTitle: "動画",
+    capAnnie: "施術中のアニー",
+    capCupping: "カッピング（吸い玉）",
+    capArm: "腕のマッサージ",
     altBeach: "プーケットのビーチとヤシの木",
     altSunset: "プーケットの海に沈む夕日",
-    altHands: "マッサージ（イメージ写真）",
     langLabel: "言語",
     tagline: "経験30年、アニーのプライベートマッサージ店",
     call: "電話で予約する",
